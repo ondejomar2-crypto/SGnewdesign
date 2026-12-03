@@ -1,0 +1,1 @@
+</main><footer class="footer"><strong>SagipConnect</strong> · Barangay Ambulong, Tanauan City, Batangas<br><small>This platform supports communication and reporting. It does not guarantee immediate rescue or replace emergency responders.</small></footer></body></html>
